@@ -1,75 +1,254 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
+# 📊 Customer Behavior Data Analysis
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+An end-to-end **Customer Behavior Data Analytics project** built using **Python, SQL, and Power BI** to analyze customer purchasing patterns, spending behavior, discounts, product preferences, and customer segments.
 
-## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+The project demonstrates a complete analytics workflow — starting from raw data cleaning and exploratory analysis, followed by SQL-based business analysis and an interactive Power BI dashboard.
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+---
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+## 🚀 Project Overview
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+The objective of this project is to transform raw customer transaction data into meaningful business insights that can help understand:
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+* Customer purchasing behavior
+* Revenue and spending patterns
+* Product performance
+* Customer segmentation
+* Discount usage and its impact on purchases
+* Customer loyalty and subscription behavior
+* Demographic trends
+* Factors influencing customer purchases
+
+### 🔄 Analytics Workflow
+
+**Raw Dataset → Python → SQL → Power BI → Business Insights**
 
 ![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
 
-## 🛠️ How to Use This Project
+---
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/vaibhavchhabra/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+## 🛠️ Tech Stack
 
-    This file contains:
+* **Python** — Data cleaning, preprocessing & exploratory data analysis
+* **Pandas** — Data manipulation and analysis
+* **NumPy** — Numerical operations
+* **Matplotlib** — Data visualization
+* **MySQL** — Business analysis and SQL querying
+* **Power BI** — Interactive dashboard and visualization
+* **Jupyter Notebook** — Data analysis environment
 
-      - Data Import
+---
 
-      - Data exploration
+## 📂 Project Structure
 
-      - Data cleaning
+```text
+Customer-Behavior-Data-Analysis/
+│
+├── Customer_Shopping_Behavior_Analysis.ipynb
+├── customer_behavior_sql_queries.sql
+├── customer_behavior_dashboard.pbix
+├── customer_shopping_behavior.csv
+├── README.md
+└── image.png
+```
 
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+---
 
-      - Create a database in SQL
+## 🐍 1. Data Analysis Using Python
 
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
+The project starts with exploring and preparing the customer transaction dataset using Python.
 
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
+### Key steps:
 
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-## 📜 License
+* Imported the raw dataset using Pandas
+* Performed initial data exploration
+* Checked dataset dimensions and data types
+* Identified missing and inconsistent values
+* Cleaned and transformed the dataset
+* Performed exploratory data analysis
+* Created visualizations to understand customer behavior
+* Prepared the cleaned dataset for SQL analysis
 
-MIT — feel free to fork, star, and use in your portfolio.
+The complete analysis is available in:
 
-## 👨‍💻 About the Author
-Hey, I’m Vaibhav Chhabra. I'm a Data Analyst passionate about data-driven problem solving and deriving business intelligence from raw data.
+`Customer_Shopping_Behavior_Analysis.ipynb`
 
-### 🚀 Let's Connect
-If you enjoyed this project and want to discuss data analytics, let's stay in touch!
+---
 
-💼 LinkedIn: [Vaibhav Chhabra](https://www.linkedin.com/in/vaibhav-chhabra/)
+## 🗄️ 2. SQL Business Analysis
 
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+After cleaning the data, the dataset was loaded into a **MySQL database** for deeper business analysis.
+
+SQL queries were written to answer practical business questions such as:
+
+* What is the total revenue generated by male and female customers?
+* Which customers used discounts but still spent above the average purchase amount?
+* Which products generate the highest revenue?
+* Which customer segments contribute the most revenue?
+* How does subscription status affect customer spending?
+* Which age groups have the highest purchasing activity?
+* How does discount usage vary across customer segments?
+* Which products have the highest purchase frequency?
+
+SQL queries are available in:
+
+`customer_behavior_sql_queries.sql`
+
+---
+
+## 📊 3. Power BI Dashboard
+
+The cleaned and analyzed data was then connected to **Power BI** to build an interactive dashboard.
+
+### Dashboard Highlights
+
+The dashboard provides an overview of:
+
+* 💰 Total Revenue
+* 🛒 Total Purchases
+* 👥 Customer Count
+* 📦 Product Performance
+* 💳 Average Purchase Amount
+* 🎯 Customer Segments
+* 🏷️ Discount Usage
+* 👤 Customer Demographics
+* ⭐ Subscription & Loyalty Behavior
+
+### Dashboard
+
+![Customer Behavior Dashboard](image.png)
+
+The Power BI dashboard allows users to interactively explore customer behavior using filters and visualizations.
+
+---
+
+## 💡 Key Business Insights
+
+Some of the major insights derived from the analysis include:
+
+* Customer spending varies significantly across different demographic groups.
+* Certain product categories contribute disproportionately to overall revenue.
+* Discount usage does not always result in lower customer spending.
+* Subscription and loyalty behavior can be analyzed to identify high-value customers.
+* Customer segmentation helps identify groups with stronger purchasing activity.
+* Product-level analysis can help businesses identify high-performing and underperforming products.
+
+> **Note:** The exact findings and numerical values are documented in the SQL analysis and Power BI dashboard.
+
+---
+
+## 📈 Business Recommendations
+
+Based on the analysis, businesses can potentially:
+
+1. **Focus on high-value customer segments**
+   Identify and retain customers who consistently generate higher revenue.
+
+2. **Optimize discount strategies**
+   Evaluate whether discounts increase purchase frequency and customer value rather than simply reducing prices.
+
+3. **Improve product-level targeting**
+   Promote high-performing products while investigating weaker-performing products.
+
+4. **Strengthen customer loyalty programs**
+   Use customer behavior and purchase history to develop targeted loyalty strategies.
+
+5. **Use demographic insights for personalization**
+   Create targeted marketing campaigns based on customer demographics and purchasing behavior.
+
+---
+
+## ⚙️ How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/vaibhavchhabra/customer-trends-data-analysis-SQL-Python-PowerBI.git
+
+cd customer-trends-data-analysis-SQL-Python-PowerBI
+```
+
+### 2. Run the Python Notebook
+
+Open:
+
+```text
+Customer_Shopping_Behavior_Analysis.ipynb
+```
+
+The notebook contains:
+
+* Data loading
+* Data exploration
+* Data cleaning
+* Data transformation
+* Exploratory analysis
+* SQL database connection
+
+### 3. Set Up the SQL Database
+
+Create a database in MySQL and load the cleaned dataset.
+
+Then open:
+
+```text
+customer_behavior_sql_queries.sql
+```
+
+Run the queries to reproduce the business analysis.
+
+### 4. Open the Power BI Dashboard
+
+Open:
+
+```text
+customer_behavior_dashboard.pbix
+```
+
+Connect Power BI to your SQL database if required and refresh the dataset.
+
+---
+
+## 📁 Files Included
+
+| File                                        | Description                      |
+| ------------------------------------------- | -------------------------------- |
+| `Customer_Shopping_Behavior_Analysis.ipynb` | Python data cleaning & EDA       |
+| `customer_behavior_sql_queries.sql`         | SQL business analysis            |
+| `customer_behavior_dashboard.pbix`          | Power BI interactive dashboard   |
+| `customer_shopping_behavior.csv`            | Raw customer transaction dataset |
+
+---
+
+## 🎯 Skills Demonstrated
+
+This project demonstrates practical experience with:
+
+* Data Cleaning
+* Exploratory Data Analysis
+* Data Transformation
+* Python & Pandas
+* SQL
+* MySQL
+* Business Problem Solving
+* Data Visualization
+* Power BI
+* Dashboard Development
+* Business Insights & Recommendations
+
+---
+
+## 👨💻 About Me
+
+Hi, I'm **Vaibhav Chhabra**, a Computer Science student interested in **Data Analytics, Machine Learning, and Data-driven problem solving**.
+
+I enjoy working with data to identify patterns, extract meaningful insights, and build solutions that support better decision-making.
+
+### 🔗 Connect With Me
+
+* **LinkedIn:** [Vaibhav Chhabra](https://www.linkedin.com/in/vaibhav-chhabra/)
+* **GitHub:** [Vaibhav Chhabra](https://github.com/vaibhavchhabra)
+
+---
+
+⭐ If you found this project useful, feel free to explore the repository and connect with me!
